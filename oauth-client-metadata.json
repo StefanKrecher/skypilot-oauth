@@ -1,0 +1,18 @@
+{
+  "client_id": "https://stefankrecher.github.io/skypilot-oauth/oauth-client-metadata.json",
+  "client_name": "SkyPilot",
+  "application_type": "web",
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "redirect_uris": [
+    "https://skypilot.prompt-insti-1165.chatgpt.site/api/bluesky/return"
+  ],
+  "scope": "atproto rpc:app.bsky.feed.getPostThread?aud=did:web:api.bsky.app#bsky_appview rpc:app.bsky.feed.getTimeline?aud=did:web:api.bsky.app#bsky_appview rpc:app.bsky.feed.searchPosts?aud=did:web:api.bsky.app#bsky_appview rpc:app.bsky.feed.getPosts?aud=did:web:api.bsky.app#bsky_appview rpc:app.bsky.actor.getProfile?aud=did:web:api.bsky.app#bsky_appview",
+  "token_endpoint_auth_method": "none",
+  "dpop_bound_access_tokens": true
+}
